@@ -1,0 +1,24 @@
+# YOLOv5 and dependencies
+torch>=1.7
+torchvision>=0.8
+numpy
+opencv-python
+Pillow
+matplotlib
+PyYAML
+tqdm
+seaborn
+pandas
+scipy
+# For YOLOv5 hub loading
+requests
+# To use YOLOv5 repo directly
+git+https://github.com/ultralytics/yolov5.git
+
+
+
+
+
+ultralytics>=8.0.100
+opencv-python>=4.5.5
+numpy>=1.21.0
