@@ -1,10 +1,17 @@
-# parking
+# Parking
 
-`parking` is a Python computer-vision project for parking-slot monitoring and vehicle detection using YOLO-based models.
+A practical computer-vision repo for parking-slot monitoring, vehicle detection, and occupancy logging.
 
-## Overview
+## Why It’s Useful
 
-The project reads camera frames, detects vehicles, compares detections against configured parking slots, and logs occupancy results for monitoring and analysis.
+`parking` focuses on a clear real-world problem: look at a live feed, identify vehicles, compare them against known slot zones, and keep a running log of what is free, occupied, or mismatched.
+
+## What It Does
+
+- detects vehicles with YOLO-based models
+- compares detections against configured parking polygons
+- identifies vacant, occupied, and mismatched slots
+- logs session results for later analysis
 
 ## Project Structure
 
@@ -20,8 +27,8 @@ parking/
 ## Requirements
 
 - Python 3.8+
-- camera input supported by OpenCV
-- model weights and slot configuration files required by the scripts
+- OpenCV-compatible camera input
+- YOLO model weights and slot configuration files expected by the scripts
 
 ## Installation
 
@@ -31,15 +38,15 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-## Running The Project
+## Run Locally
 
-Start the slot-monitoring script:
+Start the slot-monitoring workflow:
 
 ```bash
 python slots_ditect.py
 ```
 
-Depending on your workflow, you may also use:
+Related scripts:
 
 ```bash
 python slot_return.py
@@ -48,6 +55,10 @@ python vehical_ditect.py
 
 ## How It Works
 
-- `slots_ditect.py` runs detection, checks whether vehicles fall inside configured slots, and logs parking occupancy
-- `slot_return.py` and `vehical_ditect.py` support related parking-detection workflows
-- OpenCV and YOLO are used for the image-processing pipeline
+- `slots_ditect.py` runs the core detection loop, checks slot polygons, and records vacancy information.
+- `slot_return.py` and `vehical_ditect.py` support adjacent parking-detection workflows.
+- OpenCV handles video input while YOLO handles the vehicle-recognition side.
+
+## Best Fit
+
+This repo is useful for prototyping smart parking dashboards, occupancy logging, and camera-based monitoring workflows.
